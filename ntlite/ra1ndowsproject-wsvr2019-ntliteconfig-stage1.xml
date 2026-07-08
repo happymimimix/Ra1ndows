@@ -14,8 +14,6 @@
 	<RemoveComponents AppRemovalMode="Custom">
 		<c>asimov 'Telemetry Client'</c>
 		<c>bootmanagerefi 'Boot Manager (EFI)'</c>
-		<c>cloudfiles 'Cloud Files API'</c>
-		<c>deliveryoptimization 'Delivery Optimization'</c>
 		<c>deviceguard 'Device Guard'</c>
 		<c>deviceupdatecenter 'Device Update Center'</c>
 		<c>driver_uefi.inf</c>
@@ -33,54 +31,56 @@
 		<c>reliabilityanalysis 'Reliability Analysis Services'</c>
 		<c>securebootupdates 'Secure Boot updates'</c>
 		<c>superfetch</c>
+		<c>systemreset 'System Reset for Windows'</c>
 		<c>tempcache 'Cache and temp files'</c>
 		<c>waasassessment 'Windows Update Medic Service'</c>
 		<c>windowsupdate 'Windows Update'</c>
-		<c>systemreset 'System Reset for Windows'</c>
 		<c>winre 'Windows Recovery (WinRE)'</c>
 	</RemoveComponents>
 	<Compatibility protectHidden="true">
 		<ComponentFeatures>
 			<Feature enabled="yes">AppGuard</Feature>
-			<Feature enabled="no">Battle.net</Feature>
+			<Feature enabled="yes">Battle.net</Feature>
 			<Feature enabled="yes">YubiKey</Feature>
 			<Feature enabled="yes">Bluetooth</Feature>
 			<Feature enabled="yes">USBCamera</Feature>
-			<Feature enabled="no">CapFrameX</Feature>
+			<Feature enabled="yes">CapFrameX</Feature>
 			<Feature enabled="yes">Discord</Feature>
 			<Feature enabled="no">Docker</Feature>
 			<Feature enabled="yes">EAC</Feature>
 			<Feature enabled="yes">FileSharing</Feature>
 			<Feature enabled="no">iCloud</Feature>
-			<Feature enabled="no">Kaspersky</Feature>
+			<Feature enabled="yes">Kaspersky</Feature>
+			<Feature enabled="yes">ManualSetup</Feature>
 			<Feature enabled="yes">OfficeSupport</Feature>
-			<Feature enabled="no">AppxSupport</Feature>
+			<Feature enabled="yes">AppxSupport</Feature>
 			<Feature enabled="no">Netflix</Feature>
 			<Feature enabled="yes">NetworkDiscovery</Feature>
-			<Feature enabled="no">NvidiaSetup</Feature>
+			<Feature enabled="yes">NvidiaSetup</Feature>
 			<Feature enabled="no">OOBE</Feature>
 			<Feature enabled="yes">Printing</Feature>
 			<Feature enabled="no">Recommended-All</Feature>
 			<Feature enabled="yes">RDPServer</Feature>
-			<Feature enabled="no">SamsungSwitch</Feature>
+			<Feature enabled="yes">SamsungSwitch</Feature>
 			<Feature enabled="yes">Scanning</Feature>
 			<Feature enabled="yes">ServicingStack</Feature>
 			<Feature enabled="no">ShellSearchSupport</Feature>
 			<Feature enabled="yes">SnippingTool</Feature>
-			<Feature enabled="no">Spotify</Feature>
+			<Feature enabled="yes">Spotify</Feature>
 			<Feature enabled="yes">SFC</Feature>
 			<Feature enabled="yes">DefaultFonts</Feature>
 			<Feature enabled="no">SafeMode</Feature>
-			<Feature enabled="no">TeamViewer</Feature>
+			<Feature enabled="yes">TeamViewer</Feature>
 			<Feature enabled="yes">Recommended-Tablet</Feature>
+			<Feature enabled="no">HostRefresh</Feature>
 			<Feature enabled="yes">USB</Feature>
 			<Feature enabled="yes">VideoPlayback</Feature>
 			<Feature enabled="yes">VPN</Feature>
 			<Feature enabled="yes">VisualStudio</Feature>
 			<Feature enabled="yes">VSS</Feature>
 			<Feature enabled="yes">Activation</Feature>
-			<Feature enabled="no">WinSetup</Feature>
-			<Feature enabled="no">WindowsStore</Feature>
+			<Feature enabled="yes">WinSetup</Feature>
+			<Feature enabled="yes">WindowsStore</Feature>
 			<Feature enabled="no">WindowsUpdate</Feature>
 		</ComponentFeatures>
 		<MachineDrivers>
