@@ -2255,6 +2255,7 @@
 			</TweakGroup>
 			<TweakGroup name="Tree\Microsoft\Windows\Application Experience">
 				<Tweak name="AitAgent\AitAgent">remove</Tweak>
+				<Tweak name="Microsoft Compatibility Appraiser\Microsoft Compatibility Appraiser">remove</Tweak>
 				<Tweak name="ProgramDataUpdater\ProgramDataUpdater">remove</Tweak>
 				<Tweak name="StartupAppTask\StartupAppTask">remove</Tweak>
 			</TweakGroup>
