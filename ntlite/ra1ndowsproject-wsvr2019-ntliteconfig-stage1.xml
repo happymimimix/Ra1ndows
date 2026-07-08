@@ -323,8 +323,8 @@
 		<Feature name="Language.Basic~~~hi-in~0.0.1.0">true</Feature>
 		<Feature name="HostGuardian">false</Feature>
 		<Feature name="HostGuardianService-Package">false</Feature>
-		<Feature name="WCF-HTTP-Activation45">true</Feature>
-		<Feature name="WCF-HTTP-Activation">true</Feature>
+		<Feature name="WCF-HTTP-Activation45">false</Feature>
+		<Feature name="WCF-HTTP-Activation">false</Feature>
 		<Feature name="IIS-HttpErrors">false</Feature>
 		<Feature name="IIS-HttpLogging">false</Feature>
 		<Feature name="IIS-HttpRedirect">false</Feature>
@@ -465,7 +465,7 @@
 		<Feature name="NPSMMC">false</Feature>
 		<Feature name="NPAS-Role">false</Feature>
 		<Feature name="NetworkVirtualization">false</Feature>
-		<Feature name="WCF-NonHTTP-Activation">true</Feature>
+		<Feature name="WCF-NonHTTP-Activation">false</Feature>
 		<Feature name="Language.Handwriting~~~nb-no~0.0.1.0">true</Feature>
 		<Feature name="Language.OCR~~~nb-no~0.0.1.0">true</Feature>
 		<Feature name="Language.Basic~~~nb-no~0.0.1.0">true</Feature>
@@ -2263,14 +2263,6 @@
 				<Tweak name="appuriverifierdaily\appuriverifierdaily">remove</Tweak>
 				<Tweak name="appuriverifierinstall\appuriverifierinstall">remove</Tweak>
 			</TweakGroup>
-			<TweakGroup name="Tree\Microsoft\Windows\CertificateServicesClient">
-				<Tweak name="AikCertEnrollTask\AikCertEnrollTask">remove</Tweak>
-				<Tweak name="CryptoPolicyTask\CryptoPolicyTask">remove</Tweak>
-				<Tweak name="KeyPreGenTask\KeyPreGenTask">remove</Tweak>
-				<Tweak name="SystemTask\SystemTask">remove</Tweak>
-				<Tweak name="UserTask\UserTask">remove</Tweak>
-				<Tweak name="UserTask-Roam\UserTask-Roam">remove</Tweak>
-			</TweakGroup>
 			<TweakGroup name="Tree\Microsoft\Windows\Clip">
 				<Tweak name="License Validation\License Validation">remove</Tweak>
 			</TweakGroup>
@@ -2279,9 +2271,17 @@
 				<Tweak name="KernelCeipTask\KernelCeipTask">remove</Tweak>
 				<Tweak name="UsbCeip\UsbCeip">remove</Tweak>
 			</TweakGroup>
-			<TweakGroup name="Tree\Microsoft\Windows\Data Integrity Scan">
-				<Tweak name="Data Integrity Scan\Data Integrity Scan">remove</Tweak>
-				<Tweak name="Data Integrity Scan for Crash Recovery\Data Integrity Scan for Crash Recovery">remove</Tweak>
+			<TweakGroup name="Tree\Microsoft\Windows\Device Information">
+				<Tweak name="Device\Device">remove</Tweak>
+			</TweakGroup>
+			<TweakGroup name="Tree\Microsoft\Windows\Diagnosis">
+				<Tweak name="Scheduled\Scheduled">remove</Tweak>
+			</TweakGroup>
+			<TweakGroup name="Tree\Microsoft\Windows\ExploitGuard">
+				<Tweak name="ExploitGuard MDM policy Refresh\ExploitGuard MDM policy Refresh">remove</Tweak>
+			</TweakGroup>
+			<TweakGroup name="Tree\Microsoft\Windows\Flighting\FeatureConfig">
+				<Tweak name="ReconcileFeatures\ReconcileFeatures">remove</Tweak>
 			</TweakGroup>
 			<TweakGroup name="Tree\Microsoft\Windows\InstallService">
 				<Tweak name="ScanForUpdates\ScanForUpdates">remove</Tweak>
@@ -2312,9 +2312,18 @@
 				<Tweak name="Configuration\Configuration">remove</Tweak>
 				<Tweak name="Daily Collector\Daily Collector">remove</Tweak>
 			</TweakGroup>
-			<TweakGroup name="Tree\Microsoft\Windows\TPM">
-				<Tweak name="Tpm-HASCertRetr\Tpm-HASCertRetr">remove</Tweak>
-				<Tweak name="Tpm-Maintenance\Tpm-Maintenance">remove</Tweak>
+			<TweakGroup name="Tree\Microsoft\Windows\UpdateOrchestrator">
+				<Tweak name="Schedule Scan Static Task\Schedule Scan Static Task">remove</Tweak>
+				<Tweak name="USO_UxBroker\USO_UxBroker">remove</Tweak>
+			</TweakGroup>
+			<TweakGroup name="Tree\Microsoft\Windows\WaaSMedic">
+				<Tweak name="PerformRemediation\PerformRemediation">remove</Tweak>
+			</TweakGroup>
+			<TweakGroup name="Tree\Microsoft\Windows\Windows Defender">
+				<Tweak name="Windows Defender Cache Maintenance\Windows Defender Cache Maintenance">remove</Tweak>
+				<Tweak name="Windows Defender Cleanup\Windows Defender Cleanup">remove</Tweak>
+				<Tweak name="Windows Defender Scheduled Scan\Windows Defender Scheduled Scan">remove</Tweak>
+				<Tweak name="Windows Defender Verification\Windows Defender Verification">remove</Tweak>
 			</TweakGroup>
 			<TweakGroup name="Tree\Microsoft\Windows\WindowsUpdate">
 				<Tweak name="Automatic App Update\Automatic App Update">remove</Tweak>
