@@ -1,16 +1,3 @@
-Windows Registry Editor Version 5.00
-
+REGEDIT4
 [-HKEY_CLASSES_ROOT\CLSID\{D69E0717-DD4B-4B25-997A-DA813833B8AC}]
-
-[-HKEY_CLASSES_ROOT\WOW6432Node\CLSID\{D69E0717-DD4B-4B25-997A-DA813833B8AC}]
-
-[-HKEY_CLASSES_ROOT\AudioEngine\AudioProcessingObjects\{D69E0717-DD4B-4B25-997A-DA813833B8AC}]
-
-[HKEY_CLASSES_ROOT\AudioEngine\AudioProcessingObjects\{D69E0717-DD4B-4B25-997A-DA813833B8AC}]
-"Flags"=dword:0
-"MaxInputConnections"=dword:1
-"MaxInstances"=dword:0
-"MaxOutputConnections"=dword:1
-"MinInputConnections"=dword:0
-"MinOutputConnections"=dword:0
-"NumAPOInterfaces"=dword:0
+[-HKEY_CLASSES_ROOT\Wow6432Node\CLSID\{D69E0717-DD4B-4B25-997A-DA813833B8AC}]
