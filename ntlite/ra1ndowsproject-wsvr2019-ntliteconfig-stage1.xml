@@ -28,8 +28,10 @@
 		<c>microsoft.windows.oobenetworkconnectionflow 'Network Connection Flow'</c>
 		<c>microsoft.windows.sechealthui 'Windows Defender'</c>
 		<c>peauth 'Protected Environment Authorization Service'</c>
+		<c>pushnotificationssvc 'Windows Push Notifications Service (System)'</c>
 		<c>reliabilityanalysis 'Reliability Analysis Services'</c>
 		<c>securebootupdates 'Secure Boot updates'</c>
+		<c>sihclient 'Server-Initiated Healing Client'</c>
 		<c>superfetch</c>
 		<c>systemreset 'System Reset for Windows'</c>
 		<c>tempcache 'Cache and temp files'</c>
@@ -131,7 +133,7 @@
 		<Feature name="Language.Basic~~~hy-am~0.0.1.0">true</Feature>
 		<Feature name="IIS-ASPNET">false</Feature>
 		<Feature name="IIS-ASPNET45">false</Feature>
-		<Feature name="NetFx4Extended-ASPNET45">true</Feature>
+		<Feature name="NetFx4Extended-ASPNET45">false</Feature>
 		<Feature name="IIS-ASP">false</Feature>
 		<Feature name="Language.Basic~~~as-in~0.0.1.0">true</Feature>
 		<Feature name="Language.Basic~~~az-latn-az~0.0.1.0">true</Feature>
@@ -287,7 +289,7 @@
 		<Feature name="Language.TextToSpeech~~~fr-fr~0.0.1.0">true</Feature>
 		<Feature name="Language.Basic~~~fr-fr~0.0.1.0">true</Feature>
 		<Feature name="Language.TextToSpeech~~~fr-ch~0.0.1.0">true</Feature>
-		<Feature name="FSRM-Infrastructure-Services">true</Feature>
+		<Feature name="FSRM-Infrastructure-Services">false</Feature>
 		<Feature name="IIS-FTPExtensibility">false</Feature>
 		<Feature name="IIS-FTPServer">false</Feature>
 		<Feature name="IIS-FTPSvc">false</Feature>
@@ -366,7 +368,7 @@
 		<Feature name="Language.Basic~~~ga-ie~0.0.1.0">true</Feature>
 		<Feature name="IIS-ISAPIExtensions">false</Feature>
 		<Feature name="IIS-ISAPIFilter">false</Feature>
-		<Feature name="iSCSITargetServer-PowerShell">true</Feature>
+		<Feature name="iSCSITargetServer-PowerShell">false</Feature>
 		<Feature name="iSCSITargetServer">false</Feature>
 		<Feature name="iSCSITargetStorageProviders">false</Feature>
 		<Feature name="Language.Basic~~~xh-za~0.0.1.0">true</Feature>
@@ -407,7 +409,7 @@
 		<Feature name="LegacyComponents">true</Feature>
 		<Feature name="Language.Basic~~~lt-lt~0.0.1.0">true</Feature>
 		<Feature name="IIS-LoggingLibraries">false</Feature>
-		<Feature name="Printing-LPDPrintService">false</Feature>
+		<Feature name="Printing-LPDPrintService">true</Feature>
 		<Feature name="Printing-LPRPortMonitor">true</Feature>
 		<Feature name="Language.Basic~~~lb-lu~0.0.1.0">true</Feature>
 		<Feature name="Language.Handwriting~~~lb-lu~0.0.1.0">true</Feature>
@@ -429,7 +431,7 @@
 		<Feature name="MathRecognizer~~~~0.0.1.0">true</Feature>
 		<Feature name="MediaPlayback">true</Feature>
 		<Feature name="ServerMediaFoundation">true</Feature>
-		<Feature name="WCF-MSMQ-Activation45">true</Feature>
+		<Feature name="WCF-MSMQ-Activation45">false</Feature>
 		<Feature name="MSMQ-DCOMProxy">false</Feature>
 		<Feature name="MSMQ-Server">false</Feature>
 		<Feature name="MSMQ-Services">false</Feature>
@@ -439,7 +441,7 @@
 		<Feature name="Printing-PrintToPDFServices-Features">true</Feature>
 		<Feature name="App.Support.QuickAssist~~~~0.0.1.0">true</Feature>
 		<Feature name="Microsoft.WebDriver~~~~0.0.1.0">true</Feature>
-		<Feature name="AuthManager">true</Feature>
+		<Feature name="AuthManager">false</Feature>
 		<Feature name="ServerCore.AppCompatibility~~~~0.0.1.0">true</Feature>
 		<Feature name="Server-Psh-Cmdlets">true</Feature>
 		<Feature name="Printing-XPSServices-Features">true</Feature>
@@ -448,7 +450,7 @@
 		<Feature name="Server-Gui-Mgmt_onecore">false</Feature>
 		<Feature name="Server-Gui-Mgmt">true</Feature>
 		<Feature name="Server-Shell">true</Feature>
-		<Feature name="Microsoft-Windows-ServerEssentials-ServerSetup">true</Feature>
+		<Feature name="Microsoft-Windows-ServerEssentials-ServerSetup">false</Feature>
 		<Feature name="Language.Basic~~~mn-mn~0.0.1.0">true</Feature>
 		<Feature name="Print.MopriaCloudService~~~~0.0.1.0">true</Feature>
 		<Feature name="Msix.PackagingTool.Driver~~~~0.0.1.0">true</Feature>
@@ -457,7 +459,7 @@
 		<Feature name="MultiPoint-Connector-Services">true</Feature>
 		<Feature name="MultiPoint-Connector">true</Feature>
 		<Feature name="MultiPoint-Tools">true</Feature>
-		<Feature name="WCF-Pipe-Activation45">true</Feature>
+		<Feature name="WCF-Pipe-Activation45">false</Feature>
 		<Feature name="Language.Basic~~~ne-np~0.0.1.0">true</Feature>
 		<Feature name="NetworkDeviceEnrollmentServices">false</Feature>
 		<Feature name="NetworkLoadBalancingManagementClient">false</Feature>
@@ -486,7 +488,7 @@
 		<Feature name="P2P-PnrpOnly">true</Feature>
 		<Feature name="IIS-Performance">false</Feature>
 		<Feature name="Language.Basic~~~fa-ir~0.0.1.0">true</Feature>
-		<Feature name="PKIClient-PSH-Cmdlets">true</Feature>
+		<Feature name="PKIClient-PSH-Cmdlets">false</Feature>
 		<Feature name="Language.Handwriting~~~pl-pl~0.0.1.0">true</Feature>
 		<Feature name="Language.OCR~~~pl-pl~0.0.1.0">true</Feature>
 		<Feature name="Language.TextToSpeech~~~pl-pl~0.0.1.0">true</Feature>
@@ -514,18 +516,18 @@
 		<Feature name="RemoteAccessPowerShell">false</Feature>
 		<Feature name="RemoteAccess">false</Feature>
 		<Feature name="RemoteAssistance">false</Feature>
-		<Feature name="SessionDirectory">true</Feature>
+		<Feature name="SessionDirectory">false</Feature>
 		<Feature name="Gateway-UI">false</Feature>
-		<Feature name="Gateway">true</Feature>
+		<Feature name="Gateway">false</Feature>
 		<Feature name="Licensing-Diagnosis-UI">false</Feature>
 		<Feature name="Licensing-UI">false</Feature>
-		<Feature name="Licensing">true</Feature>
-		<Feature name="SBMgr-UI">true</Feature>
+		<Feature name="Licensing">false</Feature>
+		<Feature name="SBMgr-UI">false</Feature>
 		<Feature name="RSAT-RDS-Tools-Feature">false</Feature>
-		<Feature name="Remote-Desktop-Services">true</Feature>
-		<Feature name="AppServer">true</Feature>
-		<Feature name="VmHostAgent">true</Feature>
-		<Feature name="WebAccess">true</Feature>
+		<Feature name="Remote-Desktop-Services">false</Feature>
+		<Feature name="AppServer">false</Feature>
+		<Feature name="VmHostAgent">false</Feature>
+		<Feature name="WebAccess">false</Feature>
 		<Feature name="MSRDC-Infrastructure">true</Feature>
 		<Feature name="ServerManager-Core-RSAT">false</Feature>
 		<Feature name="IIS-RequestFiltering">false</Feature>
@@ -594,7 +596,7 @@
 		<Feature name="Language.Handwriting~~~nso-za~0.0.1.0">true</Feature>
 		<Feature name="Language.Basic~~~tn-za~0.0.1.0">true</Feature>
 		<Feature name="Language.Handwriting~~~tn-za~0.0.1.0">true</Feature>
-		<Feature name="SetupAndBootEventCollection">true</Feature>
+		<Feature name="SetupAndBootEventCollection">false</Feature>
 		<Feature name="ShieldedVMToolsAdminPack">false</Feature>
 		<Feature name="SNMP.Client~~~~0.0.1.0">true</Feature>
 		<Feature name="SimpleTCP">true</Feature>
@@ -647,7 +649,7 @@
 		<Feature name="Language.Fonts.Taml~~~und-Taml~0.0.1.0">true</Feature>
 		<Feature name="Language.Basic~~~ta-in~0.0.1.0">true</Feature>
 		<Feature name="Language.Basic~~~tt-ru~0.0.1.0">true</Feature>
-		<Feature name="WCF-TCP-Activation45">true</Feature>
+		<Feature name="WCF-TCP-Activation45">false</Feature>
 		<Feature name="WCF-TCP-PortSharing45">true</Feature>
 		<Feature name="TelnetClient">true</Feature>
 		<Feature name="Language.Fonts.Telu~~~und-Telu~0.0.1.0">true</Feature>
@@ -705,9 +707,9 @@
 		<Feature name="Analog.Holographic.Desktop~~~~0.0.1.0">true</Feature>
 		<Feature name="MicrosoftWindowsPowerShellV2">true</Feature>
 		<Feature name="MicrosoftWindowsPowerShell">true</Feature>
-		<Feature name="DSC-Service">true</Feature>
+		<Feature name="DSC-Service">false</Feature>
 		<Feature name="MicrosoftWindowsPowerShellISE">true</Feature>
-		<Feature name="WindowsPowerShellWebAccess">true</Feature>
+		<Feature name="WindowsPowerShellWebAccess">false</Feature>
 		<Feature name="MicrosoftWindowsPowerShellRoot">true</Feature>
 		<Feature name="WAS-WindowsActivationService">false</Feature>
 		<Feature name="Client-ProjFS">true</Feature>
