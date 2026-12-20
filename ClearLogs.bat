@@ -10,3 +10,6 @@ MKDIR "C:\Windows\SysWOW64\LogFiles"
 DEL "C:\Windows\System32\winevt" /F /S /Q
 RMDIR "C:\Windows\System32\winevt" /S /Q
 MKDIR "C:\Windows\System32\winevt"
+MKDIR "C:\Windows\System32\winevt\Logs"
+MKDIR "C:\Windows\System32\winevt\TraceFormat"
+ICACLS "C:\Windows\System32\winevt" /grant "NT SERVICE\EventLog:(OI)(CI)F" /T /C
